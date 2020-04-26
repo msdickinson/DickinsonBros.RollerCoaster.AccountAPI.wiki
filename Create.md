@@ -1,4 +1,7 @@
-### Request
+## Summary
+ Creates new account and when an email is present sends activation email.
+
+## Request
 
 _Request_
 
@@ -22,26 +25,31 @@ POST /Account/Create HTTP/1.1
 Host: localhost:5001
 Content-Type: application/json
 X-Correlation-ID: b15bc0e9-7998-4a4f-85c2-6c49cef16275
-
+Content-Length: 114
 {
-    "password": "123456784",
-    "username": "DemoUser",
-    "email": "DemoUser@Test.com"
+    "password": "12345678",
+    "username": "mark_12_9_2019_x7",
+    "email": "mark_12_9_2019_x6@Testing.com"
 }
 ```
 
-### Successful
+## Successful
 
 _Actions_
-
+* Created In API
+   * PasswordHash
+   * Salt
+   * ActivateEmailToken
+   * EmailPreferenceToken 
+   * EmailPreference - Set to "Any"
 * RollerCoasterDB [Account].[Account] - Row Inserted
    * Username
-   * PasswordHash (Created In API Call)
-   * Salt (Created In API Call)
-   * ActivateEmailToken (Generated In API Call)
-   * EmailPreferenceToken (Generated In API Call)
+   * PasswordHash
+   * Salt
+   * ActivateEmailToken
+   * EmailPreferenceToken
    * Email
-   * EmailPreference (Set To Any)
+   * EmailPreference
 * Email - If email exist in request sends email "Roller Coaster Maker - Activate Email"
 
 _HTTP Response_
@@ -61,7 +69,7 @@ api-supported-versions: 1.0
 }
 ```
 
-### Bad Request
+## Bad Request
 When any of the vaildation fails as defined in request
 
 ```
@@ -76,7 +84,7 @@ X-Correlation-ID: <string>
     "traceId": <string>,
     "errors": {...}
 ```
-### Conflict
+## Conflict
 When an account exists using the same email or username.
 
 ```
@@ -87,7 +95,7 @@ X-Correlation-ID: <string>
 api-supported-versions: 1.0
 ```
 
-### Server Error
+## Server Error
 In unexpected error occured server side.
 ```
 HTTP/1.1 500 Internal Server Error
