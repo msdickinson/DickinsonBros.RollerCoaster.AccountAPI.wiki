@@ -36,12 +36,12 @@ _Actions_
 
 * RollerCoasterDB [Account].[Account] - Row Inserted
    * Username
-   * PasswordHash
-   * Salt
-   * ActivateEmailToken
-   * EmailPreferenceToken
+   * PasswordHash (Created In API Call)
+   * Salt (Created In API Call)
+   * ActivateEmailToken (Generated In API Call)
+   * EmailPreferenceToken (Generated In API Call)
    * Email
-   * EmailPreference
+   * EmailPreference (Set To Any)
 * Email - If email exist in request sends email "Roller Coaster Maker - Activate Email"
 
 _HTTP Response_
