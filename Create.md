@@ -9,7 +9,7 @@ _Request_
 POST /api/v1/Account/Create HTTP/1.1
 Host: <string> 
 Content-Type: application/json
-X-Correlation-ID: <string> 
+X-Correlation-ID: <string Optional> 
 Content-Length: <int>
 {
     "password": <string MinLength=1>,
