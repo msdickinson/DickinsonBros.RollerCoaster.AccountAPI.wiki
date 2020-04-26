@@ -27,9 +27,9 @@ Content-Type: application/json
 X-Correlation-ID: b15bc0e9-7998-4a4f-85c2-6c49cef16275
 Content-Length: 114
 {
-    "password": "12345678",
-    "username": "mark_12_9_2019_x7",
-    "email": "mark_12_9_2019_x6@Testing.com"
+    "password": "123456784",
+    "username": "DemoUser",
+    "email": "DemoUser@Test.com"
 }
 ```
 
